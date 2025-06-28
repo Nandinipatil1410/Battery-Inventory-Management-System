@@ -1,0 +1,14 @@
+# Ignore Python cache and Django database
+*.pyc
+__pycache__/
+db.sqlite3
+
+# Ignore virtual environment
+venv/
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore static/media files (optional)
+staticfiles/
